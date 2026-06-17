@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Era Idea Engine"
+  short_description: "Pick one startup idea and go deep"
+  default_prompt: "Use $ai-era-idea-engine to evaluate my startup ideas, pick one, and turn it into a concrete founder workflow."
